@@ -38,3 +38,10 @@ This page contains all the Strapi URL links as well as the express server link
 
 
 
+## Software Architecture Diagram:
+<img width="683" alt="image" src="https://github.com/user-attachments/assets/8a312822-56b4-4458-8c3c-c8b88fab2cda">
+
+
+
+
+
