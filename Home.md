@@ -33,5 +33,8 @@ For resolving an address to latitude and longitude coordinates, we use https://g
 ## Mailchimp API:
 Mailchimp us used to collect emails from site users. This is to allow a site admin/owner to identify users that are interested in receiving a newsletter. To use this feature, a Mailchimp API key needs to be set up.
 
+## common/index.tsx:
+This page contains all the Strapi URL links as well as the express server link
+
 
 
