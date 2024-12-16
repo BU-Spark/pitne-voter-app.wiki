@@ -3,8 +3,6 @@
 This wiki goes over some of the technical details of this web app.
 
 ## Strapi CMS:
-Strapi Management Link: https://pitne-voter-app-production.up.railway.app/admin/auth/login?redirectTo=%2Fsettings
-
 Strapi is a headless content management system. It is designed such that a site administratior can add content to Strapi which is reflected in the deployed website, this allows for modifying the website content without needing to redeploy the site. The Strapi documentation can be found [here](https://docs.strapi.io/).
 
 ## Main Pages:
